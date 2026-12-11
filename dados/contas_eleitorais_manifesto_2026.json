@@ -2,19 +2,19 @@
   "ano": 2026,
   "fonte": "Tribunal Superior Eleitoral — Prestação de contas eleitorais de candidatos",
   "fonte_url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
-  "gerado_pelo_tse_em": "10/12/2026 04:05:36",
+  "gerado_pelo_tse_em": "11/12/2026 04:05:35",
   "quantidade_candidatos_no_catalogo": 20065,
-  "quantidade_candidatos_com_movimentacao": 19763,
+  "quantidade_candidatos_com_movimentacao": 19767,
   "linhas_oficiais_processadas": {
-    "receitas": 274643,
-    "contratadas": 1808774,
-    "pagas": 2032361
+    "receitas": 274891,
+    "contratadas": 1809975,
+    "pagas": 2033948
   },
   "pagamentos_sem_vinculo_excluidos": 0,
   "totais_centavos": {
-    "receitas_centavos": 703170822119,
-    "despesas_contratadas_centavos": 672652591515,
-    "despesas_pagas_centavos": 653486904015
+    "receitas_centavos": 703226616777,
+    "despesas_contratadas_centavos": 672829321730,
+    "despesas_pagas_centavos": 653719615761
   },
   "arquivos_por_uf_atual": {
     "AC": {
@@ -35,7 +35,7 @@
     },
     "BA": {
       "arquivo": "dados/contas_eleitorais_2026_ba.b64",
-      "quantidade_candidatos": 1177
+      "quantidade_candidatos": 1178
     },
     "BR": {
       "arquivo": "dados/contas_eleitorais_2026_br.b64",
@@ -51,7 +51,7 @@
     },
     "ES": {
       "arquivo": "dados/contas_eleitorais_2026_es.b64",
-      "quantidade_candidatos": 562
+      "quantidade_candidatos": 563
     },
     "GO": {
       "arquivo": "dados/contas_eleitorais_2026_go.b64",
@@ -91,7 +91,7 @@
     },
     "PR": {
       "arquivo": "dados/contas_eleitorais_2026_pr.b64",
-      "quantidade_candidatos": 1047
+      "quantidade_candidatos": 1048
     },
     "RJ": {
       "arquivo": "dados/contas_eleitorais_2026_rj.b64",
@@ -103,7 +103,7 @@
     },
     "RO": {
       "arquivo": "dados/contas_eleitorais_2026_ro.b64",
-      "quantidade_candidatos": 405
+      "quantidade_candidatos": 406
     },
     "RR": {
       "arquivo": "dados/contas_eleitorais_2026_rr.b64",
