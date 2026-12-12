@@ -2,19 +2,19 @@
   "ano": 2026,
   "fonte": "Tribunal Superior Eleitoral — Prestação de contas eleitorais de candidatos",
   "fonte_url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
-  "gerado_pelo_tse_em": "11/12/2026 04:05:35",
+  "gerado_pelo_tse_em": "12/12/2026 04:05:32",
   "quantidade_candidatos_no_catalogo": 20065,
-  "quantidade_candidatos_com_movimentacao": 19767,
+  "quantidade_candidatos_com_movimentacao": 19768,
   "linhas_oficiais_processadas": {
-    "receitas": 274891,
-    "contratadas": 1809975,
-    "pagas": 2033948
+    "receitas": 275181,
+    "contratadas": 1811292,
+    "pagas": 2035857
   },
   "pagamentos_sem_vinculo_excluidos": 0,
   "totais_centavos": {
-    "receitas_centavos": 703226616777,
-    "despesas_contratadas_centavos": 672829321730,
-    "despesas_pagas_centavos": 653719615761
+    "receitas_centavos": 703304001660,
+    "despesas_contratadas_centavos": 673052317800,
+    "despesas_pagas_centavos": 654030667415
   },
   "arquivos_por_uf_atual": {
     "AC": {
@@ -91,7 +91,7 @@
     },
     "PR": {
       "arquivo": "dados/contas_eleitorais_2026_pr.b64",
-      "quantidade_candidatos": 1048
+      "quantidade_candidatos": 1049
     },
     "RJ": {
       "arquivo": "dados/contas_eleitorais_2026_rj.b64",
