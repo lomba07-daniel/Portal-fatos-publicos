@@ -3,11 +3,11 @@
   "cargo": "Deputado Federal",
   "uf": "SC",
   "legislatura": 57,
-  "atualizado_em_utc": "2026-12-14T01:56:22+00:00",
+  "atualizado_em_utc": "2026-12-15T07:41:13+00:00",
   "quantidade_candidatos": 231,
   "quantidade_com_exercicio_atual": 11,
   "quantidade_votos": 11161,
-  "total_ceap_centavos": 1772952126,
+  "total_ceap_centavos": 1773302382,
   "arquivo": "dados/atuacao_camara_2026_sc.b64",
   "observacao": "A ausência nesta carga não significa ausência de atuação pública; o primeiro bloco cobre apenas exercício atual na Câmara, de 2023 a 2026."
 }
