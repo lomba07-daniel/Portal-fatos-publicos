@@ -6,7 +6,7 @@
   "escopo": "ano_corrente",
   "ano": 2026,
   "arquivo_anual": "https://legis.senado.leg.br/dadosabertos/arquivos/ListaVotacoes2026.json",
-  "atualizado_em_utc": "2026-12-16T04:17:23+00:00",
+  "atualizado_em_utc": "2026-12-16T19:25:28+00:00",
   "quantidade": 83,
   "validacao": "atividade_parlamentar=3, ausencia=12, licenca=1, nao=9, presente_sem_voto=16, sim=19, voto_secreto=23",
   "votacoes": [
