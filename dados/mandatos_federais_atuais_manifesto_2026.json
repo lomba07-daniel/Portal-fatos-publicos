@@ -1,13 +1,13 @@
 {
   "eleicao": 2026,
   "escopo": "mandatos_federais_atuais",
-  "atualizado_em_utc": "2026-12-15T03:43:37+00:00",
+  "atualizado_em_utc": "2026-12-21T16:55:26+00:00",
   "criterio_vinculo": "Nome civil exatamente igual após normalização e mesma UF; Presidência exige nome único. Duplicidades ficam sem vínculo.",
   "fontes": {
     "camara": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
     "senado": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json"
   },
-  "quantidade_registros_oficiais_avaliados": 147,
+  "quantidade_registros_oficiais_avaliados": 149,
   "quantidade_vinculos": 77,
   "quantidade_ambiguos": 0,
   "por_casa": {
